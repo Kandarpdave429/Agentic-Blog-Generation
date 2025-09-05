@@ -1,0 +1,11 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "blog_generator_agent": "./src/graphs/graph_builder.py:graph"
+  },
+  "env": "./.env",
+  "input_schema": {
+    "topic": "string",
+    "current_language": "string"
+  }
+}
